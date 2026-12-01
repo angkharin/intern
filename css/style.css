@@ -732,3 +732,11 @@ section:not(.hero) h2::after{transition:width .9s .25s cubic-bezier(.2,.7,.2,1)}
 .ico{width:58px;height:58px;border-radius:17px;display:grid;place-items:center;margin-bottom:18px;font:800 22px/1 ui-monospace,Consolas,monospace;color:#10141e;background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 40%,#fff));box-shadow:0 10px 28px color-mix(in srgb,var(--c) 45%,transparent);animation:float 5s ease-in-out infinite;animation-delay:calc(var(--i,0)*-.9s)}
 #skills .card::before{content:attr(data-g);position:absolute;right:-4px;bottom:-30px;font:900 128px/1 ui-monospace,Consolas,monospace;color:var(--c);opacity:.07;pointer-events:none;transition:opacity .4s,transform .4s}
 #skills .card:hover::before{opacity:.15;transform:translate(-8px,-8px) rotate(-4deg)}
+
+/* ===== Logo ===== */
+.brand{display:inline-flex;align-items:center;gap:10px}
+.logo{width:38px;height:38px;flex:none;filter:drop-shadow(0 4px 12px color-mix(in srgb,var(--glow) 45%,transparent));transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.brand:hover .logo{transform:rotate(-8deg) scale(1.08)}
+.logo .dot{transform-box:fill-box;transform-origin:center;animation:beat 2.4s ease-in-out infinite}
+@keyframes beat{50%{transform:scale(1.35)}}
+@media(max-width:360px){.logo{width:30px;height:30px}}
